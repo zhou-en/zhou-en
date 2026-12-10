@@ -40,9 +40,9 @@ func aboutMe(topic string) string {
 
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C728%20hrs%2035%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C731%20hrs%2046%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C060%20hrs%208%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C063%20hrs%2021%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -50,21 +50,45 @@ func aboutMe(topic string) string {
 🕑︎ Time Zone: America/Regina
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Other                    19 hrs 53 mins      █████████████░░░░░░░░░░░░   50.77 % 
+Markdown                 11 hrs 14 mins      ███████░░░░░░░░░░░░░░░░░░   28.70 % 
+JSON                     3 hrs 48 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.71 % 
+CSS                      1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   02.64 % 
+Go                       59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.53 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Claude Code              38 hrs 51 mins      █████████████████████████   99.15 % 
+VS Code                  20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Mac                      39 hrs 11 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 38 hrs 59 mins (99.47%)
+
+✍️ 7,169 lines written by AI, 50 lines written by hand (99.31% AI-written)
+
+🔤 27,413,216 Input Tokens, 3,674,131 Output Tokens
+
+💵 $417.75 Estimated AI Cost This Week
+
+🧠 78 AI Sessions, 916 AI Prompts
+
+Opus                     7,176 lines         ████████████████████████░   97.33 % 
+Sonnet                   152 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
+Fable                    45 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
+Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 99.31% of written lines came from AI
+📚 Verbose Prompter — average 4,250 characters per prompt
+🔁 Iterative Prompter — average 12 prompts per session
+🚀 High AI Trust — 0.95% of changed lines were hand-edited
 ```
 
 
- Last Updated on 09/12/2026 09:34:33 UTC
+ Last Updated on 10/12/2026 12:56:10 UTC
 <!--END_SECTION:waka-->
