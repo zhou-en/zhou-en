@@ -50,44 +50,45 @@ func aboutMe(topic string) string {
 🕑︎ Time Zone: America/Regina
 
 💬 Programming Languages: 
-Markdown                 6 hrs 52 mins       ██████████████░░░░░░░░░░░   55.88 % 
-JSON                     2 hrs 35 mins       █████░░░░░░░░░░░░░░░░░░░░   21.04 % 
-Other                    53 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.17 % 
-CSS                      36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.99 % 
-Go                       31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
+Markdown                 7 hrs 17 mins       ███████████████░░░░░░░░░░   58.42 % 
+Go                       1 hr 31 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
+JSON                     1 hr 29 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.99 % 
+Other                    1 hr 3 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.50 % 
+Diff                     16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.23 % 
 
 🔥 Editors: 
-Claude Code              11 hrs 58 mins      ████████████████████████░   97.29 % 
+Claude Code              12 hrs 9 mins       ████████████████████████░   97.29 % 
 VS Code                  20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.71 % 
 
 💻 Operating System: 
-Mac                      12 hrs 19 mins      █████████████████████████   100.00 % 
+Mac                      12 hrs 29 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 6 mins (98.33%)
+⏱ AI Coding Time: 12 hrs 17 mins (98.34%)
 
-✍️ 4,512 lines written by AI, 50 lines written by hand (98.9% AI-written)
+✍️ 7,926 lines written by AI, 50 lines written by hand (99.37% AI-written)
 
-🔤 11,328,598 Input Tokens, 1,773,837 Output Tokens
+🔤 18,933,872 Input Tokens, 3,176,303 Output Tokens
 
-💵 $207.50 Estimated AI Cost This Week
+💵 $324.02 Estimated AI Cost This Week
 
-🧠 40 AI Sessions, 203 AI Prompts
+🧠 45 AI Sessions, 270 AI Prompts
 
-Opus                     4,532 lines         ████████████████████████░   97.61 % 
-Sonnet                   111 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.39 % 
+Opus                     7,742 lines         ████████████████████████░   95.25 % 
+Fable                    298 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   03.67 % 
+Sonnet                   88 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.9% of written lines came from AI
-📚 Verbose Prompter — average 9,127 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 1.52% of changed lines were hand-edited
+🤖 AI-Driven — 99.37% of written lines came from AI
+📚 Verbose Prompter — average 12,005 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🚀 High AI Trust — 0.87% of changed lines were hand-edited
 ```
 
 
- Last Updated on 14/12/2026 12:23:40 UTC
+ Last Updated on 15/12/2026 18:15:32 UTC
 <!--END_SECTION:waka-->
