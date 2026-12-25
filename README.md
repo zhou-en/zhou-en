@@ -50,42 +50,21 @@ func aboutMe(topic string) string {
 🕑︎ Time Zone: America/Regina
 
 💬 Programming Languages: 
-Markdown                 43 mins             █████████████░░░░░░░░░░░░   50.25 % 
-Python                   23 mins             ███████░░░░░░░░░░░░░░░░░░   26.53 % 
-Other                    17 mins             █████░░░░░░░░░░░░░░░░░░░░   19.56 % 
-Text                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.69 % 
-Go                       1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Claude Code              1 hr 25 mins        █████████████████████████   98.58 % 
-VS Code                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Mac                      1 hr 27 mins        █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 27 mins (100.0%)
-
-✍️ 237 lines written by AI, 0 lines written by hand (100.0% AI-written)
-
-🔤 1,188,299 Input Tokens, 124,944 Output Tokens
-
-💵 $15.66 Estimated AI Cost This Week
-
-🧠 5 AI Sessions, 18 AI Prompts
-
-Opus                     237 lines           █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 12,122 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 24/12/2026 04:51:02 UTC
+ Last Updated on 25/12/2026 04:36:39 UTC
 <!--END_SECTION:waka-->
